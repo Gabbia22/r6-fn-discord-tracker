@@ -1,11 +1,11 @@
 {
   "player_1_r6": {
-    "ranked_kills": 957,
-    "ranked_deaths": 854,
-    "ranked_wins": 93,
-    "ranked_kd": 1.12,
-    "rank_points": 3669,
-    "ranked_rank": "Emerald 4",
+    "ranked_kills": 0,
+    "ranked_deaths": 0,
+    "ranked_wins": 0,
+    "ranked_kd": 0.0,
+    "rank_points": 0,
+    "ranked_rank": "Unranked",
     "casual_kills": 11,
     "casual_deaths": 11,
     "casual_wins": 2,
