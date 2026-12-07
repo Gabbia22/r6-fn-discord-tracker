@@ -20,11 +20,11 @@
     "time_played_hours": 0
   },
   "player_2_r6": {
-    "ranked_kills": 92,
-    "ranked_deaths": 43,
-    "ranked_wins": 4,
-    "ranked_kd": 2.14,
-    "rank_points": 2831,
+    "ranked_kills": 102,
+    "ranked_deaths": 47,
+    "ranked_wins": 5,
+    "ranked_kd": 2.17,
+    "rank_points": 2836,
     "ranked_rank": "Gold 2",
     "casual_kills": 11,
     "casual_deaths": 7,
@@ -32,12 +32,12 @@
     "casual_kd": 1.57,
     "casual_mmr": 0,
     "casual_rank": "Unranked",
-    "overall_kills": 177,
-    "overall_deaths": 105,
-    "overall_wins": 11,
-    "overall_kd": 1.69,
+    "overall_kills": 187,
+    "overall_deaths": 109,
+    "overall_wins": 12,
+    "overall_kd": 1.72,
     "level": 88,
-    "time_played_hours": 0
+    "time_played_hours": 326
   },
   "player_3_r6": {
     "ranked_kills": 330,
